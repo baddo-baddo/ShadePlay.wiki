@@ -1,0 +1,1 @@
+ShadePlay by baddo & Claude - [Download](https://github.com/baddo-baddo/ShadePlay/releases/latest) - [Report a problem or share feedback](https://github.com/baddo-baddo/ShadePlay/issues/new/choose) - [Source](https://github.com/baddo-baddo/ShadePlay) - MIT License
